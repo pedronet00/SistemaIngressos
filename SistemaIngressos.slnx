@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="SistemaIngressos.API/SistemaIngressos.API.csproj" />
+    <Project Path="SistemaIngressos.Application/SistemaIngressos.Application.csproj" />
+    <Project Path="SistemaIngressos.Crosscutting/SistemaIngressos.Crosscutting.csproj" Id="0de79ed2-f92d-4bdc-b718-2121441da384" />
+    <Project Path="SistemaIngressos.Domain/SistemaIngressos.Domain.csproj" />
+    <Project Path="SistemaIngressos.Infrastructure/SistemaIngressos.Infrastructure.csproj" />
+  </Folder>
+</Solution>
